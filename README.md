@@ -53,4 +53,4 @@ API di-deploy ke [Vercel](https://vercel.com) menggunakan entry point `api/index
 
 ## API Reference
 
-Dokumentasi lengkap seluruh endpoint (request/response, format error, autentikasi) tersedia di [shookie-docs/05-API-Documentation.md](https://github.com/firza16/shookie-docs/blob/main/05-API-Documentation.md).
+Dokumentasi lengkap seluruh endpoint (request/response, format error, autentikasi) tersedia di [shookie-docs/06-API-Documentation.md](https://github.com/firza16/shookie-docs/blob/main/06-API-Documentation.md).
