@@ -2,8 +2,8 @@
 
 Backend REST API untuk **Shookie**, platform e-commerce cookies dengan alur pembayaran QRIS manual (tanpa payment gateway pihak ketiga). Pembeli checkout, menerima instruksi pembayaran QRIS, lalu admin memverifikasi pembayaran secara manual melalui dashboard sebelum status pesanan diperbarui.
 
-🔗 **Live API:** `https://shookie-backend.vercel.app/`
-🔗 **Frontend:** [shookie-frontend](https://github.com/firza16/shookie-frontend)
+🔗 **Live API:** `https://shookie-backend.vercel.app/` <br>
+🔗 **Frontend:** [shookie-frontend](https://github.com/firza16/shookie-frontend) <br>
 📄 **Dokumentasi lengkap** (ERD, arsitektur, sequence diagram, API reference, system design document): [shookie-docs](https://github.com/firza16/shookie-docs)
 
 ## Tech Stack
